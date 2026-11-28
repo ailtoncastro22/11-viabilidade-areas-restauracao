@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document id="root_doc">
+    <Document id="imoveis_prioritarios">
+      <name>imoveis_prioritarios</name>
+      <Placemark id="imoveis_prioritarios.1">
+        <name>#1 PA-1500000-13477B51F52B4322</name>
+        <description>1094 ha elegíveis</description>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -48.428244403273,-2.84619391606981,0
+                -48.4091646876867,-2.85751349191804,0
+                -48.3916234255839,-2.89260927584479,0
+                -48.4297630421274,-2.88458197081646,0
+                -48.428244403273,-2.84619391606981,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="imoveis_prioritarios.2">
+        <name>#2 PA-1500000-94384A733713DBED</name>
+        <description>460 ha elegíveis</description>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -48.5859848062163,-2.83293723420149,0
+                -48.5784093519716,-2.82672084462166,0
+                -48.5758644708388,-2.82621225450276,0
+                -48.5270914683025,-2.84440962832062,0
+                -48.5465241801497,-2.85796699644611,0
+                -48.5851012438057,-2.83808886382083,0
+                -48.5859848062163,-2.83293723420149,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="imoveis_prioritarios.3">
+        <name>#3 PA-1500000-57B62D116546AF4B</name>
+        <description>2284 ha elegíveis</description>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -48.3887497906211,-2.93539920818937,0
+                -48.3893106454608,-2.91352687485729,0
+                -48.3846007677624,-2.89735392967144,0
+                -48.3667608510406,-2.88553163968819,0
+                -48.3532318372933,-2.89042839032989,0
+                -48.3445726999914,-2.89854384284292,0
+                -48.3382475644036,-2.90989611883095,0
+                -48.3438845823082,-2.92587430647487,0
+                -48.3733091374491,-2.94190094389981,0
+                -48.3788860186596,-2.94067164420135,0
+                -48.3887497906211,-2.93539920818937,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="imoveis_prioritarios.4">
+        <name>#4 PA-1500000-A30C5848AF02E91A</name>
+        <description>669 ha elegíveis</description>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -48.5270006723678,-2.71163272371019,0
+                -48.4856540850457,-2.71154705944657,0
+                -48.4758391851861,-2.74093998429152,0
+                -48.5243852259128,-2.71809201329324,0
+                -48.5270006723678,-2.71163272371019,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="imoveis_prioritarios.5">
+        <name>#5 PA-1500000-72972B0ABC837B95</name>
+        <description>1546 ha elegíveis</description>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -48.4091646876867,-2.85751349191804,0
+                -48.3661765810974,-2.85092368533003,0
+                -48.3667608510406,-2.88553163968819,0
+                -48.3846007677624,-2.89735392967144,0
+                -48.3916234255839,-2.89260927584479,0
+                -48.4091646876867,-2.85751349191804,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="imoveis_prioritarios.6">
+        <name>#6 PA-1500000-FD5527285A1D03CD</name>
+        <description>928 ha elegíveis</description>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -48.3733091374491,-2.94190094389981,0
+                -48.3497814313117,-2.96197870379572,0
+                -48.3371842456436,-2.97437922109451,0
+                -48.3370335857014,-2.9750060942269,0
+                -48.3373136930232,-2.97615006201257,0
+                -48.3401896117795,-2.98144636771684,0
+                -48.3761275750017,-2.98654681672573,0
+                -48.3788860186596,-2.94067164420135,0
+                -48.3733091374491,-2.94190094389981,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="imoveis_prioritarios.7">
+        <name>#7 PA-1500000-21B5C276CDCABAC6</name>
+        <description>2654 ha elegíveis</description>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -48.5047336415918,-2.79522737609678,0
+                -48.4953045568335,-2.80185796016049,0
+                -48.4910341357228,-2.83084863733562,0
+                -48.5270914683025,-2.84440962832062,0
+                -48.5758644708388,-2.82621225450276,0
+                -48.516370111649,-2.79400903917697,0
+                -48.5047336415918,-2.79522737609678,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="imoveis_prioritarios.8">
+        <name>#8 PA-1500000-E9BA171C9529AADC</name>
+        <description>2310 ha elegíveis</description>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -48.4854615060072,-2.86329958285227,0
+                -48.4823099308261,-2.90160370341864,0
+                -48.5071474594837,-2.91859382138018,0
+                -48.5502976805402,-2.9141272920976,0
+                -48.5481878658388,-2.90866785713293,0
+                -48.4902186202989,-2.84731927583733,0
+                -48.4854615060072,-2.86329958285227,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="imoveis_prioritarios.9">
+        <name>#9 PA-1500000-D643DE1ADA4EA3BC</name>
+        <description>2456 ha elegíveis</description>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -48.4902186202989,-2.84731927583733,0
+                -48.4902837483735,-2.83205778976252,0
+                -48.4297428974425,-2.84335353433874,0
+                -48.428244403273,-2.84619391606981,0
+                -48.4297630421274,-2.88458197081646,0
+                -48.4332065992013,-2.88792036237298,0
+                -48.4854615060072,-2.86329958285227,0
+                -48.4902186202989,-2.84731927583733,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="imoveis_prioritarios.10">
+        <name>#10 PA-1500000-5F5EBAEB077818A1</name>
+        <description>734 ha elegíveis</description>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -48.3629813227499,-2.84109551768481,0
+                -48.3517138328476,-2.83382912049376,0
+                -48.3225795531146,-2.86718697403696,0
+                -48.3532318372933,-2.89042839032989,0
+                -48.3667608510406,-2.88553163968819,0
+                -48.3661765810974,-2.85092368533003,0
+                -48.3629813227499,-2.84109551768481,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Document>
+  </Document>
+</kml>
