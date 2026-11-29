@@ -4,6 +4,11 @@ Estudo geoespacial que responde à primeira pergunta de todo projeto de reflores
 
 ![Mapa de viabilidade](outputs/mapa_viabilidade.png)
 
+## 🖥️ Demo interativa
+**[Abrir a demo →](https://ailtoncastro22.github.io/demos/arr.html)**: mapa com o raster de aptidão e os imóveis CAR; ajuste a área mínima e o ranking é refeito na hora, com download da lista.
+
+Para gerar localmente: `python src/painel_web.py` cria [`outputs/painel_arr.html`](outputs/painel_arr.html), um HTML autocontido que abre direto no navegador.
+
 ## 🎯 Problema
 Numa região de 160 mil ha, nem toda área aberta serve para um projeto de restauração com geração de créditos:
 - áreas **desmatadas recentemente** não podem ser elegíveis, senão o projeto premiaria quem desmatou;
