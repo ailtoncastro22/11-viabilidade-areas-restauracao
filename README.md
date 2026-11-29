@@ -1,5 +1,7 @@
 # 🌱 Viabilidade de Áreas para Restauração Florestal (ARR)
 
+🇧🇷 Português · [🇺🇸 English](README.en.md)
+
 Estudo geoespacial que responde à primeira pergunta de todo projeto de reflorestamento ou de carbono ARR (*Afforestation, Reforestation and Revegetation*): **onde estão as áreas elegíveis e quais imóveis rurais procurar primeiro?** O estudo combina uso do solo em duas datas, áreas protegidas, APPs, cadastro CAR e uma análise multicritério, tudo em raster e vetor com Python.
 
 ![Mapa de viabilidade](outputs/mapa_viabilidade.png)
