@@ -9,7 +9,7 @@ Estudo geoespacial que responde à primeira pergunta de todo projeto de reflores
 
 Para gerar localmente: `python src/painel_web.py` cria [`outputs/painel_arr.html`](outputs/painel_arr.html), um HTML autocontido que abre direto no navegador.
 
-## 🎯 Problema
+## 🎯 Desafio
 Numa região de 160 mil ha, nem toda área aberta serve para um projeto de restauração com geração de créditos:
 - áreas **desmatadas recentemente** não podem ser elegíveis, senão o projeto premiaria quem desmatou;
 - **UCs e Terras Indígenas** ficam fora;
