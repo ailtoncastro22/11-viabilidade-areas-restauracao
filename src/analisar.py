@@ -22,6 +22,9 @@ from matplotlib.patches import Patch
 from rasterio.features import rasterize
 from scipy.ndimage import distance_transform_edt, label
 
+import cartografia as carto
+import estilo
+
 RAIZ = Path(__file__).resolve().parents[1]
 DATA, OUT = RAIZ / "data", RAIZ / "outputs"
 FLORESTA, PASTAGEM, SOJA, URBANO, AGUA = 3, 15, 39, 24, 33
@@ -173,24 +176,34 @@ def main() -> None:
         rodovias.plot(ax=ax, color="#333", linewidth=1)
         ax.set_xlim(ext[0], ext[1])
         ax.set_ylim(ext[2], ext[3])
-        ax.set_axis_off()
-        ax.plot([ext[0] + 1500, ext[0] + 11500], [ext[2] + 1500] * 2, color="black", lw=3)
-        ax.text(ext[0] + 6500, ext[2] + 2400, "10 km", ha="center", fontsize=8, bbox={"fc": "white", "alpha": 0.7, "lw": 0, "pad": 1})
+        ax.set_xticks([])
+        ax.set_yticks([])
+        for lado in ax.spines.values():
+            lado.set_visible(True)
+            lado.set_color(carto.TINTA)
+        carto.barra_escala(ax)
         if leg:
             ax.legend(handles=leg + [Patch(facecolor="none", edgecolor="#0d47a1", linestyle="--", label="UC / Terra Indígena")],
                       loc="upper center", bbox_to_anchor=(0.5, -0.01), ncol=2, fontsize=8, frameon=False)
+    fig.canvas.draw()
+    fig.set_layout_engine("none")  # congela o layout antes de pôr a rosa dos ventos
+    for ax in axs:
+        carto.norte(fig, ax, 0.085)
     fig.savefig(OUT / "mapa_viabilidade.png", dpi=120, bbox_inches="tight")
     plt.close(fig)
 
+    estilo.aplicar()
     fig, ax = plt.subplots(figsize=(10, 4.8))
     y = np.arange(len(funil))[::-1]
-    ax.barh(y, funil["area_ha"], color=["#9e9e9e"] + ["#a5d6a7"] * (len(funil) - 2) + ["#2e7d32"], height=0.7)
+    ax.barh(y, funil["area_ha"], color=["#B9B9AE"] + ["#A9C98A"] * (len(funil) - 2) + [estilo.VERDE], height=0.7)
+    ax.grid(axis="x")
+    ax.grid(axis="y", visible=False)
     for yi, (_, r) in zip(y, funil.iterrows()):
-        ax.text(r["area_ha"] + 800, yi, f"{r['area_ha']:,.0f} ha ({r['pct_area_estudo']:.0f}%)".replace(",", "."), va="center", fontsize=9)
+        ax.text(r["area_ha"] + 800, yi, f"{estilo.numero(r['area_ha'])} ha ({r['pct_area_estudo']:.0f}%)", va="center", fontsize=9,
+                color=estilo.TINTA)
     ax.set_yticks(y, funil["etapa"])
     ax.set_xlim(0, funil["area_ha"].max() * 1.25)
     ax.set_title("Funil de elegibilidade: quanto da área sobra a cada critério", loc="left")
-    ax.spines[["top", "right"]].set_visible(False)
     ax.set_xlabel("hectares")
     ax.xaxis.set_major_formatter(lambda v, _: f"{v:,.0f}".replace(",", "."))
     fig.tight_layout()
