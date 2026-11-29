@@ -7,7 +7,7 @@ A geospatial study that answers the first question of every reforestation or ARR
 ![Suitability map](outputs/mapa_viabilidade.png)
 
 ## 🖥️ Interactive demo
-**[Open the demo →](https://ailtoncastro22.github.io/demos/arr.html)** (interface in Portuguese): map with the suitability raster and the CAR properties; adjust the minimum area and the ranking is rebuilt on the spot, with a downloadable list.
+**[Open the demo →](https://ailtoncastro22.github.io/demos/arr.html?lang=en)** (in English, with a PT/EN switch): map with the suitability raster and the CAR properties; adjust the minimum area and the ranking is rebuilt on the spot, with a downloadable list.
 
 To build it locally: `python src/painel_web.py` creates [`outputs/painel_arr.html`](outputs/painel_arr.html), a self-contained HTML file that opens straight in the browser.
 
@@ -91,4 +91,4 @@ python src/analisar.py --area-minima 500
 ## 🛠️ Technologies
 Python · rasterio · GeoPandas · SciPy (`ndimage`) · NumPy · Matplotlib · multi-criteria analysis · Brazilian Forest Code · MapBiomas
 
-> The maps, charts and code are in Portuguese, the language of the original audience; this page summarizes the project in English.
+> The code and the static charts and maps are in Portuguese, the language of the original audience; the interactive demo can be switched to English, and this page summarizes the project in English.
